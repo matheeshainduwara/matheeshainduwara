@@ -1,20 +1,9 @@
 <div align="left">
-
-<!-- HEADER:START -->
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&height=50&lines=Hey%2C+I'm+Matheesha+%F0%9F%91%8B" alt="name"/>
-</div>
-<!-- HEADER:END -->
-
-<!-- GREETING:START -->
-<div align="center">
-
-![greeting](https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=14&duration=1&pause=100000&color=38BDF8&center=true&vCenter=true&width=600&height=45&lines=Good+evening!+-+thanks+for+checking+out+my+work&v=evening)
-
-</div>
-<!-- GREETING:END -->
-
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Matheesha%20Induwara&fontSize=62&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Full-Stack%20Developer&descSize=18&descAlignY=58" alt="header" width="100%" />
+ 
+ 
+<br/>
 <!-- ── PROFILE VIEWS + FOLLOWERS ── -->
 <div align="center">
   
@@ -29,27 +18,38 @@
 
 ## 🧠 About Me
 
-```typescript
-const me = {
-  👤name:     "Matheesha Induwara",
-  💼role:     ["Web Dev", "Tech Writer"],
-  📍location: "Sri Lanka",
-  🎓study:    "CIS Undergraduate",
-  🤝openTo:   ["Collabs", "Freelance"],
-  ⚡funFact:  "I debug in the shower",
-};
-```
+- 👋 Hi, I'm **Matheesha Induwara**, a full-stack developer
+- 🎓 **Degree:** BSc (Hons) in Computing & Information Systems, SUSL
+- 🔭 Currently working on **[Safari Fleet Manager](https://github.com/matheeshainduwara/safari-fleet-manager-MERN)**
+- 🌱 Currently learning **JavaScript**
 
 ---
 
 ## 🛠️ Tech Stack
-
+ 
 <div align="center">
-
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,tailwind,nodejs,nextjs,firebase" />
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,typescript,mysql,git,github,figma" />
-</p>
-
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>Languages</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp&perline=8" alt="languages" />
+    </td>
+    <td align="center" width="50%">
+      <b>Frontend</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&perline=8" alt="frontend" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>Backend & Databases</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&perline=8" alt="backend" />
+    </td>
+    <td align="center" width="50%">
+      <b>Tools</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=githubactions,git,figma,vscode&perline=8" alt="tools" />
+    </td>
+  </tr>
+</table>
 </div>
 
 ---
