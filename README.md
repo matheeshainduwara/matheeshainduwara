@@ -80,9 +80,9 @@
 
 ## 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- 📝 **[JavaScript Is Not Dead: Why It Still Matters in Modern Software Development](https://medium.com/@matheeshainduwara/javascript-is-not-dead-why-it-still-matters-in-modern-software-development-e22f4208e1f3)** — `Dec 26, 2026`
 - 📝 **[AlertZone: A Digital Platform for Community Safety & Non-Emergency Infrastructure Issue Reporting](https://medium.com/@matheeshainduwara/alertzone-a-digital-platform-for-community-safety-non-emergency-infrastructure-issue-reporting-b5b5fba4f0c3)** — `Sep 09, 2026`
 - 📝 **[Agentic AI Explained: How It Works, Features, Benefits, and Examples](https://medium.com/@matheeshainduwara/agentic-ai-explained-how-it-works-features-benefits-and-examples-b756080c5966)** — `Apr 10, 2026`
-- 📝 **[The Future of Programming: Why Developers Must Learn Multiple Languages](https://medium.com/@matheeshainduwara/the-future-of-programming-why-developers-must-learn-multiple-languages-bd59f9aa8361)** — `Jan 20, 2026`
 <!-- BLOG-POST-LIST:END -->
 
 ---
